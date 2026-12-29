@@ -141,6 +141,7 @@ All resources are freely available except those with a 💲 icon.
 * [Mathcheap](https://mathcheap.xyz)
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
+* [Free TI-84 Calculator](https://freeti84calculator.com/) - Free browser-based TI-84 emulator.
 
 ## Questions and Answers
 
