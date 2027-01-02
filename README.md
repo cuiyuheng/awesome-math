@@ -142,6 +142,8 @@ All resources are freely available except those with a 💲 icon.
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
 
+* [Pascal to Bar Converter](https://pascaltobar.online/) - Converts Pascal to bar exactly (1 bar = 100,000 Pa), with related pressure-unit equivalents.
+
 ## Questions and Answers
 
 * [Mathematics Stack Exchange](http://math.stackexchange.com/)
