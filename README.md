@@ -141,6 +141,7 @@ All resources are freely available except those with a 💲 icon.
 * [Mathcheap](https://mathcheap.xyz)
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
+* [Markup Calculator](https://markupcalculator.store/) - Calculates selling price, gross profit and equivalent gross margin from cost and markup percentage.
 
 ## Questions and Answers
 
