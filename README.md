@@ -142,6 +142,8 @@ All resources are freely available except those with a 💲 icon.
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
 
+* [Joule to Calorie Converter](https://jouletocalorie.online/) - Free unit converter for joules and calories across thermochemical, International Table and food kilocalorie standards, with formula shown
+*
 ## Questions and Answers
 
 * [Mathematics Stack Exchange](http://math.stackexchange.com/)
