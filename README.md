@@ -126,6 +126,7 @@ All resources are freely available except those with a 💲 icon.
 * [Sympy](https://www.sympy.org/)
 * [Sagemath](http://www.sagemath.org/)
 * [Unit Converter](https://unitconverters.net)
+*  [PSI to Bar Pressure Converter](https://psitobar.online/): free pressure unit converter using NIST SP 811 constants, with gauge, absolute and differential modes
 * [GeoGebra](https://www.geogebra.org/?lang=en)
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/)
 * [Singular](https://www.singular.uni-kl.de/)
