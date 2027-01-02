@@ -142,6 +142,8 @@ All resources are freely available except those with a 💲 icon.
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
 
+* [Quart to Liter Converter](https://quarttoliter.com/): converts US liquid, US dry and Imperial quarts to liters and back, with milliliters, cups and a chart.
+
 ## Questions and Answers
 
 * [Mathematics Stack Exchange](http://math.stackexchange.com/)
