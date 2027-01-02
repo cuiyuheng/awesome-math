@@ -141,6 +141,7 @@ All resources are freely available except those with a 💲 icon.
 * [Mathcheap](https://mathcheap.xyz)
 * [Midpoint Calculator](https://midpointcalculator.co)
 * [Quartiles Calculator](https://quartilecalculator.net)
+*  [Pool Volume Calculator](https://poolvolumecalculator.site/) - Applied geometry/volume calculator for pool shapes and average depth, in gallons, litres and cubic metres.
 
 ## Questions and Answers
 
